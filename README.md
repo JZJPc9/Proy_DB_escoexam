@@ -10,7 +10,7 @@
 | 1 | Cruz Trujillo Javier |
 | 2 | Garza Robles Gerardo |
 | 3 | Jiménez Zea Juan Pablo |
-| 4 | Velázquez de los Santos Cristopher Gabriel |
+| 4 | Velazquez de los Santos Cristopher Gabriel |
 
 ---
 
