@@ -1,0 +1,31 @@
+/* Global Styles for Examat */
+:root {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* ESCOM Color Palette */
+  --escom-blue-dark: #003366;
+  --escom-blue-main: #0056b3;
+  --escom-blue-light: #e6f0ff;
+  --escom-white: #ffffff;
+  --escom-gray: #f4f7f6;
+  --escom-text: #333333;
+  --escom-text-muted: #666666;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--escom-gray);
+  color: var(--escom-text);
+  font-family: var(--sans);
+}
+
+#root {
+  min-height: 100vh;
+}
